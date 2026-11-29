@@ -1,0 +1,14 @@
+vcpkg/
+__pycache__/
+*.pyc
+*.o
+*.out
+enum
+enum_mem
+gmon.out
+analysis.txt
+compilation_full_output.log
+Enum_Weighing_Designs/
+Enum_Weighing_Designs_iso/
+Enum_Weighing_Designs_BWM_iso/
+Enum_Weighing_Designs_model_mat/
